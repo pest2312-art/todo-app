@@ -1,0 +1,19 @@
+[package]
+name = "todo-app"
+version = "0.1.0"
+description = "간편한 윈도우용 할일 관리 프로그램"
+authors = ["you"]
+edition = "2021"
+
+[lib]
+name = "todo_app_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-sql = { version = "2", features = ["sqlite"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

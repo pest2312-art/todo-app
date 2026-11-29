@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# Tauri / Rust build output
+src-tauri/target/
+
+# Environment & logs
+.env*.local
+*.log
